@@ -1,7 +1,7 @@
 # Notes & Task API
 
 **Student:** Anusha | **Domain:** Backend
-**Live link:** _add your Render URL here after deploying_ (the free Render tier sleeps when idle, so the first request can take about 30-60 seconds)
+**Live link:** _add your Render URL here after deploying_ (https://github.com/smanusha42-spec/notes-task-api)
 
 ## 1. Overview
 A REST API for creating and managing notes and tasks. Each note has a title, content, status and priority. The list endpoint supports filtering, searching, sorting and pagination. It is built as a first production-pattern backend project.
