@@ -1,5 +1,5 @@
 import mongoose from 'mongoose';
-
+//this file defines the Note model using Mongoose, which is used to interact with a MongoDB database. It includes a schema for notes with fields for title, content, status, and priority. The schema also includes validation rules for each field. The model is then exported for use in other parts of the application.
 export const STATUSES = ['pending', 'in-progress', 'completed'];
 export const PRIORITIES = ['low', 'medium', 'high'];
 
