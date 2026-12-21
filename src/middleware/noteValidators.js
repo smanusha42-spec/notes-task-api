@@ -1,6 +1,6 @@
 import { body, param, query } from 'express-validator';
 import { STATUSES, PRIORITIES } from '../models/Note.js';
-
+// This file defines validation rules for the notes API gtusing express-validator. It includes rules for creating, updating, and retrieving notes, as well as validating note IDs and query parameters for listing notes. The validation rules ensure that incoming requests meet the required criteria before being processed by the controllers.
 export const SORT_FIELDS = ['createdAt', 'updatedAt', 'title', 'status', 'priority'];
 
 const idRule = param('id').isMongoId().withMessage('Invalid note ID');
