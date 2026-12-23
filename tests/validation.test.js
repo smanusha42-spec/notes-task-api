@@ -8,14 +8,14 @@ describe('Health and routing', () => {
     expect(res.status).toBe(200);
     expect(res.body.status).toBe('ok');
   });
-
+ 
   it('unknown route returns 404 in the standard error shape', async () => {
     const res = await request(app).get('/api/unknown');
     expect(res.status).toBe(404);
     expect(res.body).toMatchObject({ success: false });
   });
 });
-
+// These tests never reach the database: every request is rejected earlier.
 describe('Input validation (no database needed)', () => {
   it('POST without title returns 400', async () => {
     const res = await request(app).post('/api/notes').send({ content: 'x' });
