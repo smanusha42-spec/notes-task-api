@@ -9,7 +9,7 @@
       "key": "baseUrl",
       "value": "http://localhost:5000"
     },
-    {
+    { // Variable to store the note ID created in the first request
       "key": "noteId",
       "value": ""
     }
