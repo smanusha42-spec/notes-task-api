@@ -15,7 +15,7 @@
     }
   ],
   "item": [
-    {
+    { // Health check endpoint to verify the API is running
       "name": "Health check",
       "request": {
         "method": "GET",
