@@ -31,7 +31,7 @@
         }
       }
     },
-    {
+    { // Create a new note and store its ID in the collection variable
       "name": "Create note",
       "request": {
         "method": "POST",
